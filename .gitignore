@@ -1,0 +1,12 @@
+node_modules/
+*.pyc
+__pycache__/
+.env
+.env.local
+*.log
+sections_config.json
+.DS_Store
+dist/
+build/
+*.swp
+*.swo
