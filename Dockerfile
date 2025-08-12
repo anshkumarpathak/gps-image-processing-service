@@ -28,8 +28,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy Node.js package files and install
 COPY package*.json ./
-RUN npm ci --only=production
-
+RUN npm install --production
 # Copy application files
 COPY . .
 
